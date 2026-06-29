@@ -15,7 +15,7 @@ export const Footer = () => {
           <div>
           <div className="flex items-center space-x-4 flex-wrap gap-4 mb-2">
             <img src={ieee_logo} alt="IEEE Logo" className="h-12"/>
-          <img src={logo} alt="IEEESB Logo" className="h-16" />
+          <img src={logo} alt="IEEESB Logo" className="h-12" />
         </div>
             <p className="text-gray-400 mb-4">
               Advancing technology for the benefit of humanity through our

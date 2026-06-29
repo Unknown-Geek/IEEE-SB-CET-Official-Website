@@ -39,7 +39,7 @@ export const Header = () => {
               </Link>
             </li>
             <li>
-              <Link to="/#about" className="text-gray-800 hover:text-[#006699] font-medium">
+              <Link to="/about" className="text-gray-800 hover:text-[#006699] font-medium">
                 About
               </Link>
             </li>
@@ -125,7 +125,7 @@ export const Header = () => {
           <ul className="flex flex-col py-2">
             {[
               ["Home", "/#home"],
-              ["About", "/#about"],
+              ["About", "/about"],
               ["Events", "/#events"],
               ["Execom", "/execom"],
               ["Membership", "/#membership"],

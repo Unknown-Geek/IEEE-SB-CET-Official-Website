@@ -3,7 +3,8 @@
 
 @custom-variant dark (&:is(.dark *));
 html {
-    scroll-behavior:smooth;
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', sans-serif;
 }
 
 #tsparticles {
@@ -126,5 +127,6 @@ html {
     }
   body {
     @apply bg-background text-foreground;
+    font-family: 'Plus Jakarta Sans', sans-serif;
     }
 }
